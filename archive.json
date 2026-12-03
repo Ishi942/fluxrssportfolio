@@ -1,5 +1,45 @@
 [
   {
+    "title": "AMD lance 7 nouveaux Ryzen 8000 Desktop, dont les Ryzen 7 8695F et Ryzen 5 8395F",
+    "link": "https://www.clubic.com/actualite-642379-amd-lance-7-nouveaux-ryzen-8000-desktop-dont-les-ryzen-7-8695f-et-ryzen-5-8395f.html",
+    "date": "2026-12-02T17:47:00.000Z",
+    "desc": "Alors que l'on parle beaucoup du Nova Lake d'Intel, AMD fait l'actualité avec de « bonnes vieilles » puces en architecture Zen 5. Parce que, pourquoi pas…",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "Snapdragon X3 Elite : la prochaine puce pour PC de Qualcomm surchaufferait",
+    "link": "https://www.clubic.com/actualite-642388-snapdragon-x3-elite-la-prochaine-puce-pour-pc-de-qualcomm-surchaufferait.html",
+    "date": "2026-12-02T14:43:00.000Z",
+    "desc": "La prochaine puce de Qualcomm pour ordinateurs portables chaufferait trop. Alors, pour ne pas que la température s'emballe, le constructeur sera-t-il contraint d'en réduire la fréquence ?",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "Intel confirme son grand rendez-vous du CES 2027 le 5 janvier, Nova Lake en approche",
+    "link": "https://www.clubic.com/actualite-642316-intel-confirme-son-grand-rendez-vous-du-ces-2027-le-5-janvier-nova-lake-en-approche.html",
+    "date": "2026-12-02T12:06:00.000Z",
+    "desc": "Si le nom de Nova Lake n'est pas évoqué pour le CES, un « global flagship event » organisé au salon de Las Vegas ne peut guère signifier autre chose.",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "AMD ressort Zen 4 du placard avec sept nouveaux Ryzen 8000",
+    "link": "https://www.comptoir-hardware.com/actus/processeurs/48954-amd-ressort-zen-4-du-placard-avec-sept-nouveaux-ryzen-8000.html",
+    "date": "2026-12-02T11:55:42.000Z",
+    "desc": "AMD nous a habitués à étoffer ses gammes de processeurs après coup. Elle vient de le faire pour la série des Ryzen 8000G en ajoutant sept nouvelles références. Pour mémoire, ce sont des puces Zen 4, d",
+    "source": "Comptoir HW",
+    "color": "#fdd663"
+  },
+  {
+    "title": "AMD mise encore sur Zen 4 avec ces Ryzen 8000 pour PC de bureau",
+    "link": "https://www.tomshardware.fr/amd-mise-encore-sur-zen-4-avec-ces-ryzen-8000-pour-pc-de-bureau/",
+    "date": "2026-12-02T06:24:00.000Z",
+    "desc": "AMD décline ses Ryzen 8000 en versions PRO destinées aux PC d’entreprise. En haut de la gamme, le Ryzen 7 associe huit cœurs Zen 4, un circuit graphique Radeon 780M et un accélérateur dédié à l’IA. L’",
+    "source": "Tom's Hardware",
+    "color": "#8ab4f8"
+  },
+  {
     "title": "Après la puce M1 d'Apple, ses architectes défient Intel, AMD et Arm avec une start-up à 2,2 milliards",
     "link": "https://www.clubic.com/actualite-642193-apres-la-puce-m1-d-apple-ses-architectes-defient-intel-amd-et-arm-avec-une-start-up-a-2-2-milliards.html",
     "date": "2026-12-01T16:45:00.000Z",
