@@ -1,5 +1,37 @@
 [
   {
+    "title": "Intel envisagerait le retour de l'Hyper-Threading avec la génération Hammer Lake, pas avant 2029",
+    "link": "https://www.clubic.com/actualite-643366-intel-envisagerait-le-retour-de-l-hyper-threading-avec-la-generation-hammer-lake-pas-avant-2029.html",
+    "date": "2026-12-08T15:08:00.000Z",
+    "desc": "La plateforme socket LGA-1954 marquera bien le retour de l'hyper-threading chez Intel, seulement quelques années après sa suppression.",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "Fuite Raptor Lake NEXT mobile : des CPU presque identiques aux Raptor Lake ?",
+    "link": "https://www.clubic.com/actualite-643318-fuite-raptor-lake-next-mobile-des-cpu-presque-identiques-aux-raptor-lake.html",
+    "date": "2026-12-08T12:27:00.000Z",
+    "desc": "Raptor Lake NEXT se déclinera en versions desktops et en versions mobiles avec, dans les deux cas, des caractéristiques très proches de Raptor Lake.",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "Intel Wildcat Lake-R : la piste du Refresh se concrétise dans Linux",
+    "link": "https://www.comptoir-hardware.com/actus/processeurs/48964-intel-wildcat-lake-r-la-piste-du-refresh-se-concretise-dans-linux.html",
+    "date": "2026-12-08T10:57:35.000Z",
+    "desc": "Wildcat Lake Refresh n&#039;est plus seulement une rumeur de leaker. Plusieurs mois après que Jaykihn en a parlé, cette gamme de processeurs mobiles vient de laisser une première trace dans des correc",
+    "source": "Comptoir HW",
+    "color": "#fdd663"
+  },
+  {
+    "title": "Intel découvre un problème avec son Hyper-Threading, trois générations de processeurs sont touchées",
+    "link": "https://www.tomshardware.fr/intel-decouvre-un-probleme-avec-son-hyper-threading-trois-generations-de-processeurs-sont-touchees/",
+    "date": "2026-12-08T08:49:13.000Z",
+    "desc": "Intel reconnaît un défaut affectant l’Hyper-Threading de plusieurs générations de processeurs, susceptible de retarder l’exécution de certaines instructions. Aucune correction matérielle n’est prévue,",
+    "source": "Tom's Hardware",
+    "color": "#8ab4f8"
+  },
+  {
     "title": "Core 7 2700 et Core 5 2650K mènent la gamme Raptor Lake NEXT desktop d'Intel : pas de Core 9 au programme",
     "link": "https://www.clubic.com/actualite-643126-core-7-2700-et-core-5-2650k-menent-la-gamme-raptor-lake-next-desktop-d-intel-pas-de-core-9-au-programme.html",
     "date": "2026-12-07T17:49:00.000Z",
