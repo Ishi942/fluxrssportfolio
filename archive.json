@@ -1,5 +1,37 @@
 [
   {
+    "title": "Core 7 2700 et Core 5 2650K mènent la gamme Raptor Lake NEXT desktop d'Intel : pas de Core 9 au programme",
+    "link": "https://www.clubic.com/actualite-643126-core-7-2700-et-core-5-2650k-menent-la-gamme-raptor-lake-next-desktop-d-intel-pas-de-core-9-au-programme.html",
+    "date": "2026-12-07T17:49:00.000Z",
+    "desc": "Un produit opportuniste ? Voilà qui semble parfaitement décrire la nouvelle gamme Raptor Lake NEXT bientôt lancée par Intel.",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "Intel documente un défaut de l&#039;Hyper-Threading, pas de correctif prévu pour l&#039;instant",
+    "link": "https://www.comptoir-hardware.com/actus/processeurs/48962-intel-documente-un-defaut-de-lhyper-threading-pas-de-correctif-prevu-pour-linstant.html",
+    "date": "2026-12-07T12:43:50.000Z",
+    "desc": "Le site PCGH a découvert qu’Intel a documenté un défaut affectant le Hyper-Threading sur plusieurs générations de processeurs Core et Core Ultra. Le fabricant ne prévoit aucune correction matérielle. ",
+    "source": "Comptoir HW",
+    "color": "#fdd663"
+  },
+  {
+    "title": "Des Raptor Lake Next dévoilent leurs fréquences, quand Hammer Lake pourrait ressusciter le HT",
+    "link": "https://www.comptoir-hardware.com/actus/processeurs/48961-des-raptor-lake-next-devoilent-leurs-frequences-quand-hammer-lake-pourrait-ressusciter-le-ht.html",
+    "date": "2026-12-07T11:37:56.000Z",
+    "desc": "Certains profitent du dimanche pour chômer, mais pas Jaikhyn. Hier, le pape des fuites Intel a dévoilé sur X plusieurs informations sur les générations de Core à venir. Lire la suite sur Le Comptoir d",
+    "source": "Comptoir HW",
+    "color": "#fdd663"
+  },
+  {
+    "title": "Intel reconnaît un bug lié à l'Hyper-Threading sur quatre générations de Core, et ne le corrigera pas",
+    "link": "https://www.clubic.com/actualite-643018-intel-reconnait-un-bug-lie-a-l-hyper-threading-sur-quatre-generations-de-core-et-ne-le-corrigera-pas.html",
+    "date": "2026-12-07T09:38:00.000Z",
+    "desc": "Dans ses dernières notes techniques, Intel documente un erratum lié à l’Hyper-Threading qui touche les Core de 12e, 13e et 14e génération ainsi que les premiers Core Ultra. Statut officiel : « No Fix ",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
     "title": "Nova Lake et Raptor Lake NEXT : deux générations de CPU Intel, mais un lancement commun ?",
     "link": "https://www.clubic.com/actualite-642955-nova-lake-et-raptor-lake-next-deux-generations-de-cpu-intel-mais-un-lancement-commun.html",
     "date": "2026-12-06T13:45:00.000Z",
