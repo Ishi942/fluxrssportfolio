@@ -1,11 +1,51 @@
 [
   {
+    "title": "Cyberpunk 2077 sur smartphone : un pilote gratuit doublerait les performances des puces Snapdragon",
+    "link": "https://www.clubic.com/actualite-643612-cyberpunk-2077-sur-smartphone-un-pilote-gratuit-doublerait-les-performances-des-puces-snapdragon.html",
+    "date": "2026-12-09T15:36:00.000Z",
+    "desc": "En remplaçant le pilote graphique de Qualcomm par un pilote libre, un testeur a fait passer Cyberpunk 2077 de 26,9 à 55,7 images par seconde sur un smartphone Snapdragon. Les Exynos de Samsung pourrai",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
+    "title": "Un processeur Intel Core Ultra 9 4950K aperçu sous Geekbench AI",
+    "link": "https://www.cowcotland.com/news/103560/un-processeur-intel-core-ultra-9-4950k-apercu-sous-geekbench-ai.html",
+    "date": "2026-12-09T15:11:03.000Z",
+    "desc": "Décidément les prochains processeurs Nova Lake-S d'Intel occupent une place de choix dans l'actualité hardware, entre les nombreuses annonces de cartes mères Z990 de divers constructeurs et les indisc",
+    "source": "Cowcotland",
+    "color": "#81c995"
+  },
+  {
+    "title": "Le Core Ultra 9 4950K dévoile son potentiel à travers Geekbench",
+    "link": "https://www.comptoir-hardware.com/actus/processeurs/48967-le-core-ultra-9-4950k-devoile-son-potentiel-a-travers-geekbench.html",
+    "date": "2026-12-09T12:49:24.000Z",
+    "desc": "Un échantillon du Core Ultra 9 4950K a été testé à plusieurs reprises sous différentes versions de Geekbench fin novembre. Les entrées viennent seulement d’être découvertes. Elles livrent des premiers",
+    "source": "Comptoir HW",
+    "color": "#fdd663"
+  },
+  {
+    "title": "Le Ryzen 7 9850X3D passe à 356,17€ sur AliExpress, 128 € sous le prix d’Amazon",
+    "link": "https://www.clubic.com/bons-plans-643525-le-ryzen-7-9850x3d-passe-a-356-17-sur-aliexpress-128-sous-le-prix-d-amazon.html",
+    "date": "2026-12-09T12:25:00.000Z",
+    "desc": "Le processeur le plus rapide en jeu d’AMD revient moins cher que son petit frère. Le Ryzen 7 9850X3D, noté 8/10 par nos équipes, passe à 356,17 € sur AliExpress, quand le 9800X3D se vend 389 € chez Am",
+    "source": "Clubic Matériel",
+    "color": "#f28b82"
+  },
+  {
     "title": "Intel envisagerait le retour de l'Hyper-Threading avec la génération Hammer Lake, pas avant 2029",
     "link": "https://www.clubic.com/actualite-643366-intel-envisagerait-le-retour-de-l-hyper-threading-avec-la-generation-hammer-lake-pas-avant-2029.html",
     "date": "2026-12-08T15:08:00.000Z",
     "desc": "La plateforme socket LGA-1954 marquera bien le retour de l'hyper-threading chez Intel, seulement quelques années après sa suppression.",
     "source": "Clubic Matériel",
     "color": "#f28b82"
+  },
+  {
+    "title": "Un nouveau driver chipset chez AMD",
+    "link": "https://www.cowcotland.com/news/103549/un-nouveau-driver-chipset-chez-amd.html",
+    "date": "2026-12-08T14:46:18.000Z",
+    "desc": "Un nouveau driver chipset est disponible chez AMD, le 8.11.26.148, il concerne principalement les socket AM4, AM5, ainsi que certains plateformes Threadripper et des ordinateurs portables équipés de p",
+    "source": "Cowcotland",
+    "color": "#81c995"
   },
   {
     "title": "Fuite Raptor Lake NEXT mobile : des CPU presque identiques aux Raptor Lake ?",
@@ -22,6 +62,14 @@
     "desc": "Wildcat Lake Refresh n&#039;est plus seulement une rumeur de leaker. Plusieurs mois après que Jaykihn en a parlé, cette gamme de processeurs mobiles vient de laisser une première trace dans des correc",
     "source": "Comptoir HW",
     "color": "#fdd663"
+  },
+  {
+    "title": "Test AMD Ryzen 7 7800 X3D VS 9800 X3D : la battle d'aura ultime !",
+    "link": "https://www.cowcotland.com/news/103546/test-amd-ryzen-7-7800-x3d-vs-9800-x3d-la-battle-d-aura-ultime.html",
+    "date": "2026-12-08T10:45:52.000Z",
+    "desc": "Notre test du jour se nomme AMD Ryzen 7 7800 X3D VS 9800 X3D : la battle d'aura ultime ! et il a pour but de déterminer quel est le meilleur processeur labellisé gaming. Battle de X3D en cours, veuill",
+    "source": "Cowcotland",
+    "color": "#81c995"
   },
   {
     "title": "Intel découvre un problème avec son Hyper-Threading, trois générations de processeurs sont touchées",
